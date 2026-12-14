@@ -1,4 +1,4 @@
-# Estudios de vivienda: Colombia — Aptología (847 estudios)
+# Estudios de vivienda: Colombia — Aptología (848 estudios)
 
 Estudios originales con datos abiertos (CC BY 4.0) de Aptología. Cada ficha enlaza al estudio completo, con CSV y JSON descargables.
 
@@ -819,6 +819,7 @@ Estudios originales con datos abiertos (CC BY 4.0) de Aptología. Cada ficha enl
 - [Seguridad en Villanueva: 3,1 delitos denunciados por cada 1.000 habitantes, por debajo del promedio de Colombia (2025-10 a 2026-09)](seguridad-delitos-por-habitante-villanueva-la-guajira-colombia.md) — estudio: <https://www.aptologia.com/estudios/seguridad-delitos-por-habitante-villanueva-la-guajira-colombia>
 - [Venta de vivienda de 3 habitaciones en Bogotá (Colombia): mediana $ 500.410.000 para 80 m² (diciembre de 2026)](precio-3-habitaciones-venta-bogota-colombia.md) — estudio: <https://www.aptologia.com/estudios/precio-3-habitaciones-venta-bogota-colombia>
 - [Venta en Bogotá (Colombia) vs Gondomar (Portugal): Gondomar (Portugal) es 2,8 veces más cara en dólares (diciembre de 2026)](comparar-venta-bogota-co-vs-gondomar-pt.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-bogota-co-vs-gondomar-pt>
+- [Venta en Bogotá (Colombia) vs Torres Vedras (Portugal): Torres Vedras (Portugal) es 3,6 veces más cara en dólares (diciembre de 2026)](comparar-venta-bogota-co-vs-torres-vedras-pt.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-bogota-co-vs-torres-vedras-pt>
 - [Venta en Bogotá (Colombia): con ascensor el m² cuesta 2,1 % más (diciembre de 2026)](prima-ascensor-venta-bogota-colombia.md) — estudio: <https://www.aptologia.com/estudios/prima-ascensor-venta-bogota-colombia>
 - [Venta en Cali (Colombia) por número de habitaciones: de $ 277.000.000 (2 habitaciones) a $ 750.000.000 (4 o más habitaciones) (diciembre de 2026)](precio-por-habitaciones-venta-cali-colombia.md) — estudio: <https://www.aptologia.com/estudios/precio-por-habitaciones-venta-cali-colombia>
 - [Venta en Chía (Colombia) vs Mogi das Cruzes (Brasil): Mogi das Cruzes (Brasil) es 1,1 veces más cara en dólares (diciembre de 2026)](comparar-venta-chia-co-vs-mogi-das-cruzes-br.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-chia-co-vs-mogi-das-cruzes-br>
